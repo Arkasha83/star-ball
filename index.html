@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#05040c" />
+    <meta name="description" content="Star Ball: a 2026 remake of a 2005 Java pinball prototype. A space table with a gravity-bending black hole, multiball and missions." />
+    <link rel="icon" href="./original/ball/ballUpRight.png" type="image/png" />
+    <title>Star Ball</title>
+  </head>
+  <body class="in-menu">
+    <main class="stage">
+      <div class="frame">
+        <canvas id="table" aria-label="Pinball table"></canvas>
+        <div class="hud-buttons">
+          <button id="btn-skin" title="Switch artwork (K)">NEON</button>
+          <button id="btn-sound" title="Sound">SND</button>
+          <button id="btn-pause" title="Pause (P)">II</button>
+        </div>
+        <button class="touch-plunge" aria-label="Plunger">PULL</button>
+        <div id="screens"></div>
+      </div>
+      <div class="rotate-hint"><span class="phone"></span>Turn your phone sideways to play</div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "star-ball",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Star Ball: a 2026 web remake of a 2005 Java pinball prototype",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "sim": "tsx scripts/simulate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
