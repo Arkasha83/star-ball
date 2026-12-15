@@ -756,8 +756,8 @@ export class Renderer {
 
     // Labels from the 2005 drawing (kept in French, as it was written)
     label('Mine de cristal', 166, 68, 11);
-    label('Rampe Hyper', 40, 120, 10, this.ink, 0);
-    label('espace', 40, 132, 10, this.ink, 0);
+    label('Rampe Hyper', 66, 112, 10, this.ink, 0);
+    label('espace', 66, 124, 10, this.ink, 0);
     arrow(40, 100, 1);
     label('Choix des factions', 328, 150, 10);
     label('Lancent des Missions', 548, 80, 11);
