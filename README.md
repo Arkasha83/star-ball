@@ -1,5 +1,12 @@
 # Star Ball
 
+[![CI](https://github.com/Arkasha83/star-ball/actions/workflows/ci.yml/badge.svg)](https://github.com/Arkasha83/star-ball/actions/workflows/ci.yml)
+
+**[▶ Play it in your browser](https://chris-ferrario.com/games/star-ball)**
+
+![Star Ball in play: the 2005 sketch table over the nebula, during a three-ball multiball jackpot](docs/screenshot.jpg)
+
+
 A 2026 web remake of **Star Ball**, a Java pinball prototype from 2005. The original got as far as
 balls bouncing under gravity with ball-to-ball collisions; its design sketch ("Premier Jet") planned a
 full space table. This remake builds that table.
